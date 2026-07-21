@@ -3,9 +3,11 @@
 Un simulador interactivo desarrollado en MATLAB que implementa un controlador **PID (Proporcional-Integral-Derivativo)** para corregir automáticamente el ángulo de disparo de un cañón y acertar a un objetivo móvil configurado por el usuario en tiempo real.
 
 <p align="center">
-  <img width="700" alt="Vista previa del simulador" src="assets/preview.gif" />
-  <br>
-  <em>Simulación interactiva con ajuste automático de ángulo y panel de control PID.</em>
+ 
+
+https://github.com/user-attachments/assets/1f2721a2-c02d-4a7d-8550-fb0456685cac
+
+
 </p>
 
 ---
